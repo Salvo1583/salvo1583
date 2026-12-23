@@ -59,8 +59,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Salvo1583/serenity-ai/blob/main/README.it.md">📈 MarketMosaic</a></h3>
-      Opinioni, fatti e smart money dei mercati ricomposti dall'AI, con agente di ricerca e laboratorio di strategie.<br/>
+      <h3><a href="https://github.com/Salvo1583/serenity-ai/blob/main/README.it.md">📈 MarketGraph</a></h3>
+      Opinioni, fatti e smart money dei mercati collegati dall'AI, con agente di ricerca e laboratorio di strategie.<br/>
       <sub>LLM · Python · Next.js</sub>
     </td>
     <td width="50%" valign="top">
