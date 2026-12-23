@@ -59,9 +59,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Salvo1583/serenity-ai">📈 SerenityAI</a></h3>
-      An AI second brain for financial markets: LLM classification, Q&A and backtesting.<br/>
-      <sub>LLM · Python · Streamlit</sub>
+      <h3><a href="https://github.com/Salvo1583/serenity-ai">📈 MarketMosaic</a></h3>
+      Market opinions, facts and smart money pieced together by AI, with a research agent and strategy lab.<br/>
+      <sub>LLM · Python · Next.js</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Salvo1583/mythesettler-engine">🎮 MyTheSettler</a></h3>
@@ -79,6 +79,18 @@
       <h3><a href="https://github.com/Salvo1583/fashion-deal-tracker">🏷️ Fashion Deal Tracker</a></h3>
       Price tracker that detects real deals and sends Telegram alerts.<br/>
       <sub>Python · Telegram · PostgreSQL</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Salvo1583/memora-second-brain">🧠 Memora</a></h3>
+      A second brain that reads what you save online and answers with verified citations.<br/>
+      <sub>LLM · FastAPI · Expo · MCP</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Salvo1583/onetoolkit-app">🧰 OneToolKit</a></h3>
+      573 file tools in one app for desktop and Android. Nothing gets uploaded.<br/>
+      <sub>TypeScript · WebAssembly · Tauri</sub>
     </td>
   </tr>
   <tr>
